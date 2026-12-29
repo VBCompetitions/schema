@@ -67,7 +67,7 @@ To avoid this scenario, you can use a ternary statement.  This lets you say "if 
 
 For example:
 - `{S1:G1:league:1}==TM4?{S1:G1:league:2}:TM4` if the league winner in stage `S1`, group `G1` is `TM4` then resolve to the team in 2nd place, otherwise resolve to `TM4`
-- `{S1:G2:M1:winner}=={S1:G2:M3:winner}?{S1:G2:M1:loser}:{S1:G2:M1:winner}` if the winner of match `M1` in stage `S1`, group `G1` is the same as teh winner of match `M3` then resolve to the loser of match `M1`, otherwise resolve to the winner
+- `{S1:G2:M1:winner}=={S1:G2:M3:winner}?{S1:G2:M1:loser}:{S1:G2:M1:winner}` if the winner of match `M1` in stage `S1`, group `G1` is the same as the winner of match `M3` then resolve to the loser of match `M1`, otherwise resolve to the winner
 
 ## Player References
 
